@@ -1,0 +1,7 @@
+/bin/
+/runs/
+*.o
+*.out
+*.xwd
+*.zip
+.DS_Store
